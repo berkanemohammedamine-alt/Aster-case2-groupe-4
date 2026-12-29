@@ -37,6 +37,8 @@ Variation positive vers traité : environ −45 %. Les moyennes de Northbridge (
  
 **Limites IHC:** Un %Area est une proportion de pixels sélectionnés, pas une quantité de protéine. Les images traitées dérivent des champs positifs : ce ne sont pas des réplicats biologiques indépendants, et la diminution observée ne prouve pas un effet biologique. Aucune calibration physique n'est fournie.
 
+Note: Claude.AI (Anthropic) a été utilisé pour guider l'utilisation de Fiji et la création du dépôt GitHub.
+
 ### 2.2 Immunofluorescence
 Synthèse de la quantification d'intensité en immunofluorescence (**IF**) et de la viabilité cellulaire avant traitement (**`VIAB_BEFORE`**) à partir des exports Fiji/ImageJ (`if_fiji_export.csv`, `viab_before_summary_annotated.csv`, `viab_before_green_table (1).csv`, `viab_before_red_table (1).csv`).
 
