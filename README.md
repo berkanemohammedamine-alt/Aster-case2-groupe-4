@@ -8,7 +8,7 @@
  
 | Membre | Rôle | Contributions |
 |---|---|---|
-| *berkanemohammedamine-alt* | Fiji IHC | 9 mesures `dab_area_pct`, test méthodologique, macro, section IHC, rédaction du README |
+| *berkanemohammedamine-alt* | Fiji IHC | 9 mesures `dab_area_pct`, test méthodologique, macro, section IHC, assemblage du README |
 | *linamoulaoui* | Fiji IF et viabilité | 3 mesures `mean_red`, 4 comptages, tableaux de comptage, sections IF et viabilité |
 | *asmaaalaboudali-blip* | Données et Python | Contrôle qualité, `measurements_clean.csv`, `comparison_all.csv`, `ihc_summary.csv`, graphique IHC, section qualité et FAIR |
 | *cheriefbahia15-prog* | Git et synthèse | Dépôt, historique, `viability_summary.csv`, graphique de viabilité, tableau IF, assemblage du README |
@@ -40,12 +40,7 @@ Variation positive vers traité : environ −45 %. Les moyennes de Northbridge (
 ### 2.2 Immunofluorescence
 Synthèse de la quantification d'intensité en immunofluorescence (**IF**) et de la viabilité cellulaire avant traitement (**`VIAB_BEFORE`**) à partir des exports Fiji/ImageJ (`if_fiji_export.csv`, `viab_before_summary_annotated.csv`, `viab_before_green_table (1).csv`, `viab_before_red_table (1).csv`).
 
-> **Points de vigilance / contrôle qualité**
-> - Les exports `if_fiji_export.csv` et `if_fiji_export (1).csv` sont identiques.
-> - Sur l'export IF, le canal **bleu** présente les mêmes valeurs (`Mean = 25.986`, `Max = 254`, `%Area = 76.518`) pour `IF_NEG_01.tif`, `IF_POS_01.tif` et `IF_TRT_01.tif` : à vérifier avant rendu final (composite identique ou contre-coloration non recalculée séparément).
-> - Les tableaux `viab_before_green_table (1).csv` (n = 52) et `viab_before_red_table (1).csv` (n = 5) correspondent au filtre `200-Infinity` (identique à `500-Infinity` sur ce jeu).
-
-### 2.1 Immunofluorescence (IF) — Aire analysée : 1 482 752 px²
+#### Immunofluorescence (IF) — Aire analysée : 1 482 752 px²
 
 | Échantillon | Canal | Aire (px²) | Mean | Min | Max | %Area |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -58,7 +53,7 @@ Synthèse de la quantification d'intensité en immunofluorescence (**IF**) et de
 
 - **Ratios canal `red` (`Mean`)** : `TRT / POS` ≈ **44.99 %**, `TRT / NEG` ≈ **18.26×**, `POS / NEG` ≈ **40.59×**.
 
-### 2.2 Viabilité cellulaire (`VIAB_BEFORE`)
+#### Viabilité cellulaire (`VIAB_BEFORE`)
 
 | Filtre (`Size_px2`) | Vert (`Count`) | Rouge (`Count`) | Viabilité (comptage) | Aire verte (px²) | Aire rouge (px²) | Viabilité (aire) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -68,10 +63,6 @@ Synthèse de la quantification d'intensité en immunofluorescence (**IF**) et de
 | `500-Infinity` | 52 | 5 | **91.23 %** | 152 189 | 4 524 | 97.11 % |
 
 - **Répartition (`200-Infinity`)** : `Mean` vert = `142.908` (`%Area = 19.738`), `Mean` rouge = `146.526` (`%Area = 0.587`).
-
-### 2.3 Python (Colab)
-<!-- Membres 3 et 4 : notebook analysis_starter.ipynb exécuté, sorties visibles.
-Bibliothèques (pandas, matplotlib), versions, ordre d'exécution, fichiers produits. -->
 
 ## C. Qualité des données et évaluation FAIR
 
